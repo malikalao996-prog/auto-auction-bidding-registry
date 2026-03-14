@@ -1,0 +1,1 @@
+# auto-auction-bidding-registry
